@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Personal Site – Home</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body data-page="home">
+    <header class="site-header">
+        <div class="container header-inner">
+            <h1 class="logo">My Personal Site</h1>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="comments.html">Comments</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <section class="about" aria-labelledby="about-title">
+            <h2 id="about-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-photo">
+                    <img src="assets/images/profile.png" alt="Portrait photo" />
+                </div>
+                <div class="about-text">
+                    <p>Hi, I’m Anna – an Engineering Manager with a background in Cloud DevOps and a strong passion for
+                        building effective, empowered, and collaborative engineering teams. I care deeply about creating
+                        environments where people can grow, communicate openly, and feel supported in doing their best
+                        work.</p>
+                    <p>Beyond technology, I enjoy strength training, yoga, traveling, and creative hobbies like
+                        embroidery. This website is a small personal space where I can experiment, learn, and share a
+                        bit of who I am — both as a leader and as a person.</p>
+                    <p>Feel free to browse the gallery, leave a comment, or send me a message. Thanks for visiting!</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="latest-comments" aria-labelledby="latest-comments-title">
+            <h2 id="latest-comments-title">Latest Comments</h2>
+            <div id="latest-comments-list" class="card-list" aria-live="polite"></div>
+            <p class="more-link"><a href="comments.html">View all comments &raquo;</a></p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> My Personal Site. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="js/app.js" defer></script>
+</body>
+
+</html>

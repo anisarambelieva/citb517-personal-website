@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Site – Gallery</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="gallery">
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">My Personal Site</h1>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="comments.html">Comments</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section aria-labelledby="gallery-title" class="gallery-section">
+      <h2 id="gallery-title">Gallery</h2>
+      <p class="intro">Here is my visual diary — a small collection of moments, places, and ideas that reflect the things I enjoy in life.</p>
+      <div id="gallery-grid" class="gallery-grid" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> My Personal Site. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

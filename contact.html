@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Site – Contact</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">My Personal Site</h1>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="comments.html">Comments</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section aria-labelledby="contact-title" class="contact-section">
+      <h2 id="contact-title">Contact Me</h2>
+      <p class="intro">You can reach me via LinkedIn or email:</p>
+      <div class="card-list" style="grid-template-columns: repeat(auto-fill,minmax(280px,1fr));">
+        <div class="card">
+          <p><a class="btn" href="https://www.linkedin.com/in/sarambelieva/" target="_blank" rel="noopener noreferrer">Open my LinkedIn</a></p>
+        </div>
+        <div class="card">
+          <p>
+            <a class="btn" href="mailto:your.email@example.com">Send me an email</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> My Personal Site. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
