@@ -36,8 +36,9 @@ The project demonstrates DOM manipulation, JSON loading via `fetch`, responsive 
 Because the gallery loads JSON via `fetch`, you must run the site using a local server.
 
 ### Recommended:
-- VS Code → **Live Server** extension  
-  Right-click `index.html` → *Open with Live Server*
+- Using `http-server` (Node.js)
+  - Navigate to the project root directory (where index.html is located)
+  - Start the server: `http-server -p 8080`
 
 (Opening HTML files directly via `file://` will block JSON loading.)
 
