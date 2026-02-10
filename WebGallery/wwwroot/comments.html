@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Site – Comments</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body data-page="comments">
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">My Personal Site</h1>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/gallery.html">Gallery</a></li>
+          <li><a href="/comments.html">Comments</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="comments-section" aria-labelledby="comments-title">
+      <h2 id="comments-title">Leave a Comment</h2>
+      <form id="comment-form" class="comment-form" novalidate>
+        <div class="form-group">
+          <label for="comment-name">Name</label>
+          <input type="text" id="comment-name" name="name" required maxlength="60" placeholder="Your name" />
+        </div>
+        <div class="form-group">
+          <label for="comment-text">Comment</label>
+          <textarea id="comment-text" name="comment" required rows="4" maxlength="500" placeholder="Your comment"></textarea>
+        </div>
+        <button type="submit" class="btn">Submit Comment</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="all-comments-title" class="all-comments">
+      <h2 id="all-comments-title">All Comments</h2>
+      <div id="all-comments-list" class="card-list" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> My Personal Site. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="/js/app.js" defer></script>
+</body>
+</html>

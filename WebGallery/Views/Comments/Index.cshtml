@@ -1,0 +1,31 @@
+@model IEnumerable<WebGallery.Models.Comment>
+@{
+    ViewData["Title"] = "Latest Comments";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h3">Latest Comments</h1>
+    <div class="btn-group">
+        <a asp-action="Create" class="btn btn-primary">Add Comment</a>
+    </div>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">No comments yet.</div>
+}
+else
+{
+    <div class="list-group">
+        @foreach (var comment in Model)
+        {
+            <div class="list-group-item">
+                <div class="d-flex justify-content-between">
+                    <strong>@comment.Name</strong>
+                    <small class="text-muted">@comment.CreatedAt.ToLocalTime().ToString("g")</small>
+                </div>
+                <p class="mb-0 mt-2">@comment.Text</p>
+            </div>
+        }
+    </div>
+}
